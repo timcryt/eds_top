@@ -1,0 +1,12 @@
+[package]
+name = "eds_top"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+nalgebra = "0.33"
+rayon = "1"
+genawaiter = { version = "0.99", default-features = false }
+
+[profile.release]
+debug = true
